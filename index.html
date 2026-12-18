@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#722f43">
+  <meta name="description" content="Discover elegant jewelry and fashion accessories at Prisca_jewelries.">
+  <title>Prisca_jewelries | Everyday elegance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little elegance, delivered with love <span>✦</span> Lagos, Nigeria</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Prisca Jewelries home"><span class="brand-mark">P</span><span>PRISCA<small>JEWELRIES</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+      <button class="nav-cart" id="openCart">Bag <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ART OF THE FINISHING TOUCH</p>
+        <h1>Little details.<br><em>Lasting elegance.</em></h1>
+        <p class="hero-text">Jewelry and accessories that make every moment feel a little more special.</p>
+        <a class="button button-light" href="#shop">Explore the collection <span>→</span></a>
+        <div class="hero-note"><span class="note-line"></span> Thoughtfully chosen. Beautifully worn.</div>
+      </div>
+      <div class="hero-art" aria-label="Elegant jewelry display">
+        <div class="art-circle"></div><div class="art-card"><span>THE<br>DETAILS<br>MATTER.</span><i>✦</i></div>
+        <div class="art-caption">A timeless kind of beautiful</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div><span>✧</span><p>Curated pieces</p></div><div><span>◇</span><p>Easy ordering</p></div><div><span>♡</span><p>Personal service</p></div><div><span>⌖</span><p>Based in Lagos</p></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>favourite.</em></h2></div><p>Pieces to complement your style, from everyday essentials to standout accents.</p></div>
+      <div class="shop-tools"><div class="filters" id="filters"><button class="filter active" data-category="All">All pieces</button><button class="filter" data-category="Sunglasses">Sunglasses</button><button class="filter" data-category="Jewelry">Jewelry</button><button class="filter" data-category="Watches">Watches</button><button class="filter" data-category="Bags">Bags</button></div><label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search the collection" aria-label="Search products"></label></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card skeleton-card"><div class="product-visual visual-one"><span>IMAGE<br>COMING SOON</span></div><div class="product-info"><p class="product-category">SUNGLASSES</p><h3>Classic statement frames</h3><div class="product-bottom"><span class="price">Price to be confirmed</span><button class="add-button" disabled>Coming soon</button></div></div></article>
+        <article class="product-card skeleton-card"><div class="product-visual visual-two"><span>IMAGE<br>COMING SOON</span></div><div class="product-info"><p class="product-category">JEWELRY</p><h3>Golden everyday accents</h3><div class="product-bottom"><span class="price">Price to be confirmed</span><button class="add-button" disabled>Coming soon</button></div></div></article>
+        <article class="product-card skeleton-card"><div class="product-visual visual-three"><span>IMAGE<br>COMING SOON</span></div><div class="product-info"><p class="product-category">WATCHES</p><h3>Timeless wrist details</h3><div class="product-bottom"><span class="price">Price to be confirmed</span><button class="add-button" disabled>Coming soon</button></div></div></article>
+      </div>
+      <p class="catalogue-note">Our product catalogue is being prepared. New arrivals and product photographs will appear here soon.</p>
+    </section>
+
+    <section class="story-section" id="story"><div class="story-decoration">P.</div><div class="story-content"><p class="eyebrow">A NOTE FROM PRISCA</p><h2>Style is in the <em>details.</em></h2><p>Prisca_jewelries is your destination for jewelry and fashion accessories chosen to bring a thoughtful finishing touch to your look. We believe elegance can be simple, personal and effortless.</p><a href="https://wa.me/2349027488221" class="text-link" target="_blank" rel="noopener">Let's help you find your piece <span>→</span></a></div></section>
+
+    <section class="contact-section section-wrap" id="contact"><div><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h2>Let's make it <em>personal.</em></h2><p>Questions about a product or an order? Get in touch and we'll be happy to help.</p></div><div class="contact-actions"><a class="button button-wine" href="https://wa.me/2349027488221" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="email-link" href="mailto:priscajewelries@gmail.com">priscajewelries@gmail.com</a><span class="location">Lagos, Nigeria</span></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">P</span><span>PRISCA<small>JEWELRIES</small></span></a><p>Everyday elegance, thoughtfully chosen.</p><div class="footer-bottom"><span>© <span id="year"></span> Prisca_jewelries. All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag</h2></div><button class="close-drawer" id="closeCart" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something beautiful.</p></div>
+    <div class="cart-summary"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">₦0</strong></div><p>Delivery details and payment arrangements will be confirmed with you after submitting your order.</p><button class="button button-wine checkout-button" id="checkoutButton" disabled>Continue to order</button></div>
+  </aside>
+
+  <dialog id="orderDialog" class="order-dialog"><form id="orderForm"><button type="button" class="dialog-close" id="closeOrder" aria-label="Close">×</button><p class="eyebrow">ALMOST YOURS</p><h2>Delivery details</h2><p class="dialog-intro">Submit your order request. Prisca will contact you to confirm availability, delivery and payment.</p><label>Full name<input name="name" required autocomplete="name" placeholder="Your full name"></label><label>Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Phone / WhatsApp<input name="phone" required autocomplete="tel" placeholder="Your phone number"></label><label>Delivery address<textarea name="address" required rows="3" placeholder="Where should we deliver?"></textarea></label><button class="button button-wine" type="submit">Submit order request</button><p class="form-footnote">No online payment is collected on this website.</p></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
