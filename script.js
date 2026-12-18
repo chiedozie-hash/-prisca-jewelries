@@ -39,6 +39,28 @@ $('orderForm').addEventListener('submit',event=>{
   showToast('Order request created: '+orderNumber);
   setTimeout(()=>{window.open('https://wa.me/2349027488221?text='+message,'_blank','noopener');},450);
 });
-$('filters').addEventListener('click',event=>{if(event.target.matches('.filter')){document.querySelectorAll('.filter').forEach(button=>button.classList.remove('active'));event.target.classList.add('active');showToast('Product catalogue will be added soon.');}});
-$('productSearch').addEventListener('input',()=>{if($('productSearch').value.trim())showToast('The full product catalogue is coming soon.');});
+function filterProducts(){
+  const selected=document.querySelector('.filter.active')?.dataset.category||'All';
+  const query=$('productSearch').value.trim().toLowerCase();
+  let visible=0;
+  document.querySelectorAll('.product-card').forEach(card=>{
+    const categoryMatch=selected==='All'||card.dataset.category===selected;
+    const searchMatch=!query||card.dataset.name.toLowerCase().includes(query)||card.dataset.category.toLowerCase().includes(query);
+    card.hidden=!(categoryMatch&&searchMatch);
+    if(!card.hidden)visible++;
+  });
+  let empty=$('noProducts');
+  if(!empty){empty=document.createElement('p');empty.id='noProducts';empty.className='catalogue-note';$('productGrid').after(empty);}
+  empty.textContent=visible?'':'No matching pieces found. Try another search or category.';
+  empty.hidden=visible>0;
+}
+$('filters').addEventListener('click',event=>{
+  if(event.target.matches('.filter')){
+    document.querySelectorAll('.filter').forEach(button=>button.classList.remove('active'));
+    event.target.classList.add('active');
+    filterProducts();
+  }
+});
+$('productSearch').addEventListener('input',filterProducts);
+filterProducts();
 renderCart();
